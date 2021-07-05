@@ -1,6 +1,6 @@
 # Purpose
 
-This map was first created to leverage the power of modern front-end frameworks and for me to learn how to create a front-ended web application. I also wanted to create a figurative "one-stop shop" for information where users currently share information through images the community creates and shares online.
+This map was first created to leverage the power of modern front-end frameworks and for me to learn how to create a front-ended web application. I also wanted to create a figurative "one-stop shop" for information where users currently share information through images of the in-game map.
 
 # Core Principles and Requirements
 
